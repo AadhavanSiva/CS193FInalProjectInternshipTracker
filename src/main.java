@@ -144,7 +144,8 @@ void main() {
                 //V2 featuure. should loop through internship tracker and find internships that have upcoming
                 // deadlines.
             } else if (command == 4) {
-                IO.println("Thank you for using Aadhavan's Internship tracker, goodbye for now.");
+                internshipTracker.export("internshipData.ser");
+                IO.println("Thank you for using Aadhavan's Internship tracker, your data has been saved at internshipData.ser, goodbye for now.");
             } else {
                 IO.println("Invalid command. Try again.");
             }
