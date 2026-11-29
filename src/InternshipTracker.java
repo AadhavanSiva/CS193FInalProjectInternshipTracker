@@ -78,8 +78,9 @@ public class InternshipTracker {
         int upcoming = 0;
         for (Internship i : internships) {
             long days = ChronoUnit.DAYS.between(today, i.getDeadline());
-            if(0 < days && days < 7 && !(i.getApplied())) {
-                IO.println(i.toString() + " this is due in " + days + "day(s).");
+            if(-1 < days && days <= 7 && !(i.getApplied())) {
+                
+                IO.println(i.toString() + " this is due in " + days + " day(s).");
                 upcoming++;
             }
         }

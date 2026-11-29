@@ -140,7 +140,7 @@ void main() {
                     IO.println("Invalid command. Try again. Enter i for import e for export.");
                 }
             } else if (command == 3) {
-                IO.println("There are " + internshipTracker.getDeadlines() + "internship(s) deadlines upcoming within 7 days");
+                IO.println("There are " + internshipTracker.getDeadlines() + " internship(s) deadlines upcoming within 7 days");
             } else if (command == 4) {
                 internshipTracker.export("internshipData.ser");
                 IO.println("Thank you for using Aadhavan's Internship tracker, your data has been saved at internshipData.ser, goodbye for now.");

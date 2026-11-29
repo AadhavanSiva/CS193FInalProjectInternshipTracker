@@ -1,0 +1,40 @@
+Enter a Command 1:Add/remove 2:Import/Export 3:Deadlines 4:Quit :
+So you want to add or remove(a/r):
+Enter the company name:
+Enter the role you are applying for:
+Have you applied to this internship(y/n):
+if you have applied enter the current status(a for accepted, w for waiting, r for rejection):
+Enter the deadline(yyyy-mm-dd):
+Internship at nvidia for swe intern added successfully.
+Enter a Command 1:Add/remove 2:Import/Export 3:Deadlines 4:Quit :
+So you want to add or remove(a/r):
+Enter the company name:
+Enter the role you are applying for:
+Have you applied to this internship(y/n):
+if you have applied enter the current status(a for accepted, w for waiting, r for rejection):
+Enter the deadline(yyyy-mm-dd):
+Failed to add internship, likely a duplicate entry.
+Enter a Command 1:Add/remove 2:Import/Export 3:Deadlines 4:Quit :
+So you want to add or remove(a/r):
+Enter the company name:
+Enter the role you are applying for:
+Have you applied to this internship(y/n):
+if you have applied enter the current status(a for accepted, w for waiting, r for rejection):
+Enter the deadline(yyyy-mm-dd):
+Please follow the given format for deadline submission
+Enter the deadline(yyyy-mm-dd):
+Internship at google for swe intern added successfully.
+Enter a Command 1:Add/remove 2:Import/Export 3:Deadlines 4:Quit :
+Internship at nvidia for the role swe intern. Has applied: false. Deadline to apply is 2026-12-02. this is due in 3 day(s).
+There are 1 internship(s) deadlines upcoming within 7 days
+Enter a Command 1:Add/remove 2:Import/Export 3:Deadlines 4:Quit :
+So you want to add or remove(a/r):
+Enter the company name:
+Enter the role you are applying for:
+Internship at google as a swe intern removed successfully
+Enter a Command 1:Add/remove 2:Import/Export 3:Deadlines 4:Quit :
+So you want to import or export(i/e):
+Enter the file name:
+Successfully stored internship data to demo.ser
+Enter a Command 1:Add/remove 2:Import/Export 3:Deadlines 4:Quit :
+Thank you for using Aadhavan's Internship tracker, your data has been saved at internshipData.ser, goodbye for now.
