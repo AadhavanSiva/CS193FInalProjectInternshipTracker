@@ -3,6 +3,8 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
+import java.time.LocalDate;
+import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 
 public class InternshipTracker {
@@ -61,13 +63,26 @@ public class InternshipTracker {
                 internship = (Internship) ois.readObject();
             }
         } catch (EOFException e) {
-            IO.println(success + " internships successfully added");
-            IO.println(failed + " internships failed to add, likely a duplicates");
+            IO.println(success + " internship(s) successfully added.");
+            IO.println(failed + " internship(s) failed to add.");
             return true;
         } catch (Exception e) {
             IO.println("File not found please ensure your file exists");
             return false;
         }
         
+    }
+
+    public int getDeadlines() {
+        LocalDate today = LocalDate.now();
+        int upcoming = 0;
+        for (Internship i : internships) {
+            long days = ChronoUnit.DAYS.between(today, i.getDeadline());
+            if(0 < days && days < 7 && !(i.getApplied())) {
+                IO.println(i.toString() + " this is due in " + days + "day(s).");
+                upcoming++;
+            }
+        }
+        return upcoming;
     }
 }

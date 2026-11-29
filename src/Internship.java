@@ -52,8 +52,7 @@ public class Internship implements Serializable {
 
     @Override
     public String toString() {
-        return "Internship at " + company + " for the role " + role + " has applied: " + applied 
-            + " current status is " + status + " deadline to apply is " + deadline; 
+        return "Internship at " + company + " for the role " + role + ". Has applied: "  +  applied +  ". Deadline to apply is " + deadline + "."; 
     }
 
     @Override
@@ -63,5 +62,6 @@ public class Internship implements Serializable {
         } 
         return false;
     }
+    
 
 }

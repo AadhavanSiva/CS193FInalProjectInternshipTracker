@@ -112,7 +112,6 @@ void main() {
 
     int command = 0;
     InternshipTracker internshipTracker = new InternshipTracker();
-
     while (command != 4) {
         try {
             command = Integer.parseInt(IO.readln("Enter a Command 1:Add/remove 2:Import/Export 3:Deadlines 4:Quit :\n"));
@@ -141,8 +140,7 @@ void main() {
                     IO.println("Invalid command. Try again. Enter i for import e for export.");
                 }
             } else if (command == 3) {
-                //V2 featuure. should loop through internship tracker and find internships that have upcoming
-                // deadlines.
+                IO.println("There are " + internshipTracker.getDeadlines() + "internship(s) deadlines upcoming within 7 days");
             } else if (command == 4) {
                 internshipTracker.export("internshipData.ser");
                 IO.println("Thank you for using Aadhavan's Internship tracker, your data has been saved at internshipData.ser, goodbye for now.");
