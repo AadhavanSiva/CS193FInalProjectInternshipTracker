@@ -1,8 +1,21 @@
 
 import java.time.LocalDate;
 
+/**
+ * Command line internship tracker. Shows a menu so the student can add,
+ * remove, export, and import internships, check upcoming deadlines, and quit.
+ * Data is saved to internshipdata.ser when the student quits.
+ *
+ * @author Aadhavan Sivakumar, Purdue CS 193
+ * @version Nov 29, 2026
+ */
 
-
+/**
+ * Asks the student for an internship's details, retrying until each answer
+ * is valid, then adds it and prints whether it worked.
+ *
+ * @param internshipTracker the tracker to add the internship to
+ */
 void add(InternshipTracker internshipTracker) {
     
     String company = repeatUntilValid("Enter the company name:\n");
@@ -54,6 +67,12 @@ void add(InternshipTracker internshipTracker) {
     }
 }
 
+/**
+ * Asks for a company and role, then removes the matching internship
+ * and prints whether one was found.
+ *
+ * @param internshipTracker the tracker to remove the internship from
+ */
 void remove(InternshipTracker internshipTracker) {
     String company = repeatUntilValid("Enter the company name:\n");
     String role = repeatUntilValid("Enter the role you are applying for:\n");
@@ -66,6 +85,11 @@ void remove(InternshipTracker internshipTracker) {
 
 }
 
+/**
+ * Asks for a filename and exports the internships to it.
+ *
+ * @param internshipTracker the tracker to export
+ */
 void export(InternshipTracker internshipTracker) {
     String filename = repeatUntilValidFilename("Enter the file name:\n");
 
@@ -77,6 +101,11 @@ void export(InternshipTracker internshipTracker) {
     }
 }
 
+/**
+ * Asks for a filename and imports internships from it into the tracker.
+ *
+ * @param internshipTracker the tracker to import into
+ */
 void importInternships(InternshipTracker internshipTracker) {
     
     String filename = repeatUntilValidFilename("Enter the file name:\n");
@@ -88,6 +117,12 @@ void importInternships(InternshipTracker internshipTracker) {
     }
 }
 
+/**
+ * Asks for a filename until it ends in .ser or .dat and does not start with a period.
+ *
+ * @param message the prompt to show
+ * @return the valid filename in lowercase
+ */
 String repeatUntilValidFilename(String message) {
     String filename = repeatUntilValid(message);
     while ((filename.startsWith(".") || !(filename.endsWith(".ser") || filename.endsWith(".dat")))) {
@@ -96,6 +131,12 @@ String repeatUntilValidFilename(String message) {
     return filename.toLowerCase();
 }
 
+/**
+ * Asks the question until the student types something other than a blank answer.
+ *
+ * @param message the prompt to show
+ * @return the answer in lowercase
+ */
 String repeatUntilValid(String message) {
     String result = IO.readln(message);
     if (result == null || result.equals("")) {

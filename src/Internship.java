@@ -1,6 +1,25 @@
 import java.io.Serializable;
 import java.time.LocalDate;
 
+/**
+ * Represents one internship the student is tracking, including the company,
+ * role, whether they have applied, the application status, and the deadline.
+ * Two internships are considered the same if they have the same company and role.
+ *
+ * @author Aadhavan Sivakumar, Purdue CS 193
+ * @version Nov 29, 2026
+ */
+
+/**
+ * Creates an internship. Company, role, and status are stored in lowercase.
+ *
+ * @param company the name of the company
+ * @param role the role being applied for
+ * @param applied whether the student has applied
+ * @param status the application status (a, w, or r)
+ * @param deadline the application deadline
+ */
+
 public class Internship implements Serializable {
     private String company;
     private String role;
