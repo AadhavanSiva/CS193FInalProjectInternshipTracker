@@ -119,6 +119,10 @@ Enter a Command 1:Add/remove 2:Import/Export 3:Deadlines 4:Quit :
 4
 Thank you for using Aadhavan's Internship tracker, your data has been saved at internshipData.ser, goodbye for now.
 ```
+## Demo
+
+[Watch the demo video](https://www.youtube.com/watch?v=R9g9ZS5L9Ic)
+
 
 ## Roadmap
 
